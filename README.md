@@ -4,7 +4,9 @@ A simple TV app for Android TV, Google TV and phones.
 
 ![Home screen of the app, shown with made-up channels](screenshots/home.png)
 
-The channels in the picture are made up.
+<img src="screenshots/phone.png" alt="The app on a phone, shown with made-up channels" width="280">
+
+The channels in the pictures are made up.
 
 ## Download
 
